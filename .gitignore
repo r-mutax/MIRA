@@ -1,2 +1,7 @@
 log
 AGENTS.md
+build/
+libmira.a
+.clangd
+.vscode/
+
